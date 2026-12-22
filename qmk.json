@@ -2,5 +2,6 @@
     "userspace_version": "1.1",
     "build_targets": [
         ["bastardkb/skeletyl/promicro", "lucaato"]
+        ["splitkb/aurora/corne/rev1", "lucaato"]
     ]
 }

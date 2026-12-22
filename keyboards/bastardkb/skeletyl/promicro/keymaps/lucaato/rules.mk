@@ -1,5 +1,4 @@
 # CONSOLE_ENABLE=yes
-# KEYCODE_STRING_ENABLE = yes
 
 USER_NAME=manna-harbour_miryoku
 

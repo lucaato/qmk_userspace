@@ -5,9 +5,6 @@
 
 #pragma once
 
-// #include "keyboards/skeletyl/config.h"
-
-// TODO Enable if the resistor on R5 R6 is soldered
 #define SPLIT_HAND_PIN F1
 #define SPLIT_HAND_PIN_LOW_IS_LEFT
 
