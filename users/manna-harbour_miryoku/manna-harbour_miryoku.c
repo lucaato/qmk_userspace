@@ -7,6 +7,7 @@
 
 #include "manna-harbour_miryoku.h"
 
+#include "custom_tap_hold.h"
 
 // Additional Features double tap guard
 

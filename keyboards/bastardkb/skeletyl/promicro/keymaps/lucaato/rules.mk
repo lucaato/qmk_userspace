@@ -3,7 +3,6 @@
 USER_NAME=manna-harbour_miryoku
 
 CONVERT_TO=rp2040_ce
-KEYCODE_STRING_ENABLE=yes
 
 PIN_COMPATIBLE = elite_c
 
